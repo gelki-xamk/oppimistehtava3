@@ -1,0 +1,26 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Henkilo {
+  id                  Int    @id @default(autoincrement())
+  etunimi             String
+  sukunimi            String
+  titteli             String
+  puhelin             String
+  aloittanutPvm       String
+  aloittanutAikaleima String
+  sahkoposti          String
+  kuva                String
+}
+
+model Kayttaja {
+  id       Int    @id @default(autoincrement())
+  tunnus   String @unique
+  salasana String
+}

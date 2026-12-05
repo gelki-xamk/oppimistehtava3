@@ -1,0 +1,13 @@
+node_modules/
+.env
+generated/
+dist/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
